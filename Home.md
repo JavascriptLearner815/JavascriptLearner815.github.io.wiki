@@ -1,1 +1,1 @@
-Welcome to the github-pages-with-jekyll wiki!
+Welcome to the JavascriptLearner815.github.io wiki!
